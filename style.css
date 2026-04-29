@@ -1,12 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&display=swap');
 
 :root {
-    --cor-de-fundo: lab(#960018);
-    --verde: #00FFFF;
-    --branco: #000000;
-    --botao-ativo: #000000;
-    --botao-inativo: rgba(58, 55, 94, 0.5);
-    --texto-fundo: rgba(58, 55, 94, 0.3);
+    --cor-de-fundo: #bfffea; /* aqua mais suave e menos estourado */
+    --verde: #007a7a; /* mais escuro pra contraste */
+    --branco: #0b1b1b; /* texto escuro forte */
+    --botao-ativo: #004d4d; /* bem mais visível */
+    --botao-inativo: #66c2b8; /* mais forte que antes */
+    --texto-fundo: rgba(0, 77, 77, 0.12);
 }
 
 body {
@@ -14,7 +14,6 @@ body {
     color: var(--branco);
     font-family: 'Chakra Petch', sans-serif;
 }
-
 
 .conteudo-principal {
     display: flex;
@@ -36,11 +35,10 @@ body {
     color: var(--verde);
 }
 
-
 .botao {
     font-family: 'Chakra Petch', sans-serif;
     background-color: var(--botao-inativo);
-    color: var(--branco);
+    color: #ffffff; /* texto branco nos botões para destaque */
     display: flex;
     justify-content: center;
     padding: 1em;
@@ -61,56 +59,57 @@ body {
     display: block;
 }
 
-.botao.ativo{
+.botao.ativo {
     background-color: var(--botao-ativo);
-    border-bottom: 4px solid var(--verde);
+    border-bottom: 4px solid #00ffff;
 }
 
-.abas-textos{
+.abas-textos {
     background-color: var(--texto-fundo);
     padding: 40px;
     border-radius: 0 0 40px 40px;
 }
-.aba-conteudo.ativo{
-    display:block;
+
+.aba-conteudo.ativo {
+    display: block;
 }
 
-.aba-conteudo{
+.aba-conteudo {
     display: none;
 }
 
-.aba-conteudo-titulo-principal{
+.aba-conteudo-titulo-principal {
     font-size: 28px;
     text-align: center;
 }
-.aba-conteudo-titulo-secundario{
+
+.aba-conteudo-titulo-secundario {
     text-align: center;
     color: var(--verde);
     text-transform: uppercase;
 }
 
-.contador{
-    display:flex;
+.contador {
+    display: flex;
     justify-content: center;
     flex-wrap: wrap;
 }
-.contador-digito{
+
+.contador-digito {
     padding: 0 16px;
     text-align: center;
     min-width: 100px;
 }
 
-.contador-digito-numero{
+.contador-digito-numero {
     font-size: 80px;
     margin: 0;
-
 }
 
-.contador-digito-texto{
+.contador-digito-texto {
     color: var(--verde);
     font-size: 20px;
     margin: 0;
-
 }
 
 @media screen and (min-width: 768px) {

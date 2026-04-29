@@ -15,10 +15,12 @@ for (let i = 0; i < botoes.length; i++) {
 }
 
 const contadores = document.querySelectorAll(".contador");
-const tempoObjetivo1 = new Date("2026-10-05T00:55:00");
-const tempoObjetivo2 = new Date("2026-12-05T00:50:00");
-const tempoObjetivo3 = new Date("2026-12-30T00:50:00");
-const tempoObjetivo4 = new Date("2026-12-01T00:50:00");
+
+// Datas corrigidas
+const tempoObjetivo1 = new Date("2026-11-01T13:30:00"); // ENEM (1º dia aproximado)
+const tempoObjetivo2 = new Date("2026-04-30T12:30:00"); // trabalho do buiu
+const tempoObjetivo3 = new Date("2026-12-31T23:59:59"); // currículo até fim do ano
+const tempoObjetivo4 = new Date("2026-12-05T00:50:00"); // mantive o outro que você tinha
 
 const tempos = [tempoObjetivo1,tempoObjetivo2,tempoObjetivo3,tempoObjetivo4];
 
